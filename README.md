@@ -4,9 +4,9 @@
 
 **AI-powered resume screening and ATS scoring system**
 
-[![Tests](https://github.com/your-username/resume-filter/actions/workflows/test.yml/badge.svg)](https://github.com/your-username/resume-filter/actions/workflows/test.yml)
-[![Lint](https://github.com/your-username/resume-filter/actions/workflows/lint.yml/badge.svg)](https://github.com/your-username/resume-filter/actions/workflows/lint.yml)
-[![Docker](https://github.com/your-username/resume-filter/actions/workflows/docker.yml/badge.svg)](https://github.com/your-username/resume-filter/actions/workflows/docker.yml)
+[![Tests](https://github.com/EngEban/resume-filter/actions/workflows/test.yml/badge.svg)](https://github.com/EngEban/resume-filter/actions/workflows/test.yml)
+[![Lint](https://github.com/EngEban/resume-filter/actions/workflows/lint.yml/badge.svg)](https://github.com/EngEban/resume-filter/actions/workflows/lint.yml)
+[![Docker](https://github.com/EngEban/resume-filter/actions/workflows/docker.yml/badge.svg)](https://github.com/EngEban/resume-filter/actions/workflows/docker.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.12](https://img.shields.io/badge/python-3.12-blue.svg)](https://www.python.org/downloads/release/python-3120/)
 
@@ -94,7 +94,7 @@ See [docs/architecture.md](docs/architecture.md) for details.
 ### 1. Clone & configure
 
 ```bash
-git clone https://github.com/your-username/resume-filter.git
+git clone https://github.com/EngEban/resume-filter.git
 cd resume-filter
 cp .env.example .env
 python scripts/generate_master_key.py
